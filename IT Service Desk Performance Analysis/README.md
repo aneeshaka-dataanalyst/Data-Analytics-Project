@@ -129,7 +129,28 @@ insights.
 - KPI Analysis
 - Business Insights
 
+## 📁 Project Files
 
+| File | Description |
+|---|---|
+| `support_tickets.csv` | Original IT service desk dataset (1,000 records) |
+| SQL Analysis File | MySQL queries used for data analysis |
+
+## 🚀 How to Explore This Project
+
+1. Download the CSV dataset.
+2. Open MySQL Workbench.
+3. Import the dataset into MySQL.
+4. Open the SQL analysis script.
+5. Execute the queries to explore service desk performance.
+
+## 👩‍💻 Author
+
+**Aneesha K A**
+
+Aspiring Data Analyst | SQL | Python | Power BI | Excel
+
+[GitHub Profile](https://github.com/aneeshaka-dataanalyst)
 
 
 
