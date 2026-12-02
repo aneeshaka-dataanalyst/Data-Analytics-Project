@@ -81,6 +81,10 @@ The project explores:
 
 - `Employee_Workforce_Attrition_Analysis.xlsx` – Excel analysis and dashboard.
 
+## 📊 Dashboard Preview
+
+![Employee Attrition Dashboard](Employee_Attrition_Dashboard.webp)
+
 ## 👩‍💻 Author
 
 **Aneesha K A**
