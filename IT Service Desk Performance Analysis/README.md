@@ -94,6 +94,52 @@ The project includes analysis of:
 - Tickets exceeding 60-minute first-response threshold
 - Resolved/closed tickets exceeding 24-hour resolution threshold
 
+## 📊 SQL Analysis & Results
+
+The following SQL queries were used to analyze ticket resolution performance, priority-wise performance, customer satisfaction, and monthly resolution trends.
+
+### 1. Overall Resolution Rate
+
+**SQL Query**
+
+![Overall Resolution Rate Query](01_Overall_Resolution_Rate_Query.png)
+
+**Query Result**
+
+![Overall Resolution Rate Result](02_Overall_Resolution_Rate_Result.png)
+
+**Result:** 1,000 total tickets, 835 resolved or closed tickets, and an overall resolution rate of 83.50%.
+
+### 2. Resolution Rate by Priority
+
+**SQL Query**
+
+![Resolution by Priority Query](03_Resolution_By_Priority_Query.png)
+
+**Query Result**
+
+![Resolution by Priority Result](04_Resolution_By_Priority_Result.png)
+
+### 3. Customer Satisfaction by Channel
+
+**SQL Query**
+
+![Customer Satisfaction Query](05_Customer_Satisfaction_Query.png)
+
+**Query Result**
+
+![Customer Satisfaction Result](06_Customer_Satisfaction_Result.png)
+
+### 4. Monthly Resolution Rate
+
+**SQL Query**
+
+![Monthly Resolution Rate Query](07_Monthly_Resolution_Rate_Query.png)
+
+**Query Result**
+
+![Monthly Resolution Rate Result](08_Monthly_Resolution_Rate_Result.png)
+
 ## Key Business Insights
 
 - The overall ticket resolution rate was **83.50%**, with 835 of 1,000 tickets resolved 
