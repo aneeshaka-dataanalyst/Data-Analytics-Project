@@ -82,7 +82,7 @@ structured for analysis.
 
 A preview of the cybersecurity incident dataset used for the analysis.
 
-![Dataset Preview](images/dataset-preview.png)
+![Dataset Preview](images/dataset_preview.png)
 
 ---
 
@@ -114,7 +114,20 @@ percentage contributions, cumulative contribution, and overall growth.
 
 Screenshots showcasing SQL queries and analytical results using MySQL.
 
-![SQL Analysis](images/dataset-preview.png)
+![SQL Analysis](images/sql-analysis-01.png)
+
+![SQL Analysis](images/sql-analysis-02.png)
+![SQL Analysis](images/sql-analysis-03.png)
+
+![SQL Analysis](images/sql-analysis-04.png)
+
+![SQL Analysis](images/sql-analysis-05.png)
+
+![SQL Analysis](images/sql-analysis-06.png)
+
+![SQL Analysis](images/sql-analysis-07.png)
+
+![SQL Analysis](images/sql-analysis-08.png)
 
 ---
 
@@ -179,7 +192,7 @@ The dashboard allows users to explore cybersecurity incident patterns interactiv
 
 An interactive dashboard presenting cybersecurity incident trends, yearly comparisons, incident categories, and key analytical findings.
 
-![Final Power BI Dashboard](images/dataset-preview.png)
+![Final Power BI Dashboard](images/final_dashboard.png)
 
 ---
 
