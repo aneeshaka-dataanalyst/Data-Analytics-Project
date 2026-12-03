@@ -102,11 +102,11 @@ The following SQL queries were used to analyze ticket resolution performance, pr
 
 **SQL Query**
 
-![Overall Resolution Rate Query](01_Overall_Resolution_Rate_Query.png)
+![Overall Resolution Rate Query](screenshots/01_Overall_Resolution_Rate_Query.png)
 
 **Query Result**
 
-![Overall Resolution Rate Result](02_Overall_Resolution_Rate_Result.png)
+![Overall Resolution Rate Result](screenshots/02_Overall_Resolution_Rate_Result.png)
 
 **Result:** 1,000 total tickets, 835 resolved or closed tickets, and an overall resolution rate of 83.50%.
 
@@ -114,31 +114,31 @@ The following SQL queries were used to analyze ticket resolution performance, pr
 
 **SQL Query**
 
-![Resolution by Priority Query](03_Resolution_By_Priority_Query.png)
+![Resolution by Priority Query](screenshots/03_Resolution_By_Priority_Query.png)
 
 **Query Result**
 
-![Resolution by Priority Result](04_Resolution_By_Priority_Result.png)
+![Resolution by Priority Result](screenshots/04_Resolution_By_Priority_Result.png)
 
 ### 3. Customer Satisfaction by Channel
 
 **SQL Query**
 
-![Customer Satisfaction Query](05_Customer_Satisfaction_Query.png)
+![Customer Satisfaction Query](screenshots/05_Customer_Satisfaction_Query.png)
 
 **Query Result**
 
-![Customer Satisfaction Result](06_Customer_Satisfaction_Result.png)
+![Customer Satisfaction Result](screenshots/06_Customer_Satisfaction_Result.png)
 
 ### 4. Monthly Resolution Rate
 
 **SQL Query**
 
-![Monthly Resolution Rate Query](07_Monthly_Resolution_Rate_Query.png)
+![Monthly Resolution Rate Query](screenshots/07_Monthly_Resolution_Rate_Query.png)
 
 **Query Result**
 
-![Monthly Resolution Rate Result](08_Monthly_Resolution_Rate_Result.png)
+![Monthly Resolution Rate Result](screenshots/08_Monthly_Resolution_Rate_Result.png)
 
 ## Key Business Insights
 
