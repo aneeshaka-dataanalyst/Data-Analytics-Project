@@ -1,6 +1,6 @@
-# IT Service Desk Performance Analysis
+# 🎧 IT Service Desk Performance Analysis
 
-## Project Overview
+## 📌 Project Overview
 
 This project analyzes 1,000 IT service desk support tickets using MySQL to evaluate 
 ticket volume, response times, resolution performance, customer satisfaction, and 
@@ -9,7 +9,7 @@ unresolved ticket backlog.
 The analysis identifies operational patterns across ticket priority, category, channel, 
 and status to provide data-driven insights into service desk performance.
 
-## Objectives
+## 🎯 Objectives
 
 - Analyze overall service desk ticket volume
 - Measure first response and resolution times
@@ -21,14 +21,14 @@ and status to provide data-driven insights into service desk performance.
 - Identify long-response and long-resolution tickets
 - Analyze monthly service desk performance
 
-## Tools & Technologies
+## 🛠️ Tools & Technologies
 
 - MySQL 8.0
 - MySQL Workbench
 - SQL
 - GitHub
 
-## Dataset
+## 📂 Dataset
 
 The dataset contains 1,000 individual IT support tickets with the following fields:
 
@@ -43,7 +43,7 @@ The dataset contains 1,000 individual IT support tickets with the following fiel
 - Status
 - Satisfaction Score
 
-## Data Preparation
+## 🧹 Data Preparation
 
 The dataset was prepared in MySQL by:
 
@@ -53,7 +53,7 @@ The dataset was prepared in MySQL by:
 - Converting the original timestamp into a usable DATETIME field
 - Validating ticket counts and customer records
 
-## SQL Analysis
+## 🔍 SQL Analysis
 
 The project includes analysis of:
 
@@ -140,7 +140,7 @@ The following SQL queries were used to analyze ticket resolution performance, pr
 
 ![Monthly Resolution Rate Result](screenshots/08_Monthly_Resolution_Rate_Result.png)
 
-## Key Business Insights
+## 💡 Key Business Insights
 
 - The overall ticket resolution rate was **83.50%**, with 835 of 1,000 tickets resolved 
 or closed.
@@ -155,13 +155,13 @@ or closed.
 - Monthly resolution rates ranged from **78.31% to 90.36%**.
 - Resolution performance varied across ticket priorities and categories.
 
-## Conclusion
+## 📝 Conclusion
 
 This project demonstrates how SQL can be used to analyze IT service desk data, measure 
 operational performance, identify support backlogs, and generate data-driven business 
 insights.
 
-## Skills Demonstrated
+## 💻 Skills Demonstrated
 
 - SQL
 - MySQL
