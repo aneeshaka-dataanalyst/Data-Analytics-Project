@@ -33,6 +33,12 @@ The dataset contains **1,000 records**, providing the foundation for the analysi
 
 ![Dataset Preview](images/dataset-preview.png)
 
+## 📊 Final Dashboard Preview
+
+The interactive dashboard presents the key findings, performance metrics, sales trends, and business insights derived from the analysis.
+
+![Final Dashboard Preview](images/final-dashboard.png)
+
 ## 💡 Skills Demonstrated
 
 Excel | Power BI | Data Cleaning | Data Analysis | Data Visualization | Dashboard Development | Analytical Thinking
