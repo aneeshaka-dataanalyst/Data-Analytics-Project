@@ -1,4 +1,4 @@
-# Employee Workforce & Attrition Analysis
+# 👥 Employee Workforce & Attrition Analysis
 
 ## 📌 Project Overview
 
