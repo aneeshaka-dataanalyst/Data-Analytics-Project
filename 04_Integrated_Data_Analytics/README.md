@@ -46,7 +46,7 @@ An analytical project focused on exploring grocery sales data using Excel and Po
 
 📂 **Explore Grocery Sales Analysis**
 
-[View Grocery Sales Analysis](ADD_GROCERY_PROJECT_LINK)
+[View Grocery Sales Analysis](Grocery Sales Analysis/)
 
 ---
 
@@ -80,7 +80,7 @@ An end-to-end analytical project focused on analyzing cybersecurity incidents re
 
 📂 **Explore Indian Cybersecurity & CERT-In Incident Analysis**
 
-[View Indian Cybersecurity Analysis](ADD_CYBERSECURITY_PROJECT_LINK)
+[View Indian Cybersecurity Analysis](Indian-Cybersecurity-CERT-In-Analysis)
 
 ## 💡 Skills Demonstrated
 
