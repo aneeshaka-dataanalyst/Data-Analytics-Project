@@ -82,7 +82,7 @@ structured for analysis.
 
 A preview of the cybersecurity incident dataset used for the analysis.
 
-![Dataset Preview](images/dataset_preview.png)
+![Dataset Preview](images/Dataset_preview.png)
 
 ---
 
