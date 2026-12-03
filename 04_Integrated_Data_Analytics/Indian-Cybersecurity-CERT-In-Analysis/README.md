@@ -78,6 +78,10 @@ Activities included:
 No unnecessary transformations were applied because the source tables were already 
 structured for analysis.
 
+📊 Excel Analysis
+
+Screenshots highlighting data cleaning, data organization, and analysis performed using Microsoft Excel.
+
 ---
 
 ### 2. SQL Analysis
@@ -103,6 +107,10 @@ Key SQL techniques used:
 
 The analysis examined yearly trends, year-over-year growth, incident-type rankings, 
 percentage contributions, cumulative contribution, and overall growth.
+
+🗄️ SQL Analysis
+
+Screenshots showcasing SQL queries and analytical results using MySQL.
 
 ---
 
@@ -162,6 +170,10 @@ analysis.
 * Incident Type
 
 The dashboard allows users to explore cybersecurity incident patterns interactively.
+
+📈 Final Power BI Dashboard
+
+An interactive dashboard presenting cybersecurity incident trends, yearly comparisons, incident categories, and key analytical findings.
 
 ---
 
