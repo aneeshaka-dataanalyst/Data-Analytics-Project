@@ -78,9 +78,11 @@ Activities included:
 No unnecessary transformations were applied because the source tables were already 
 structured for analysis.
 
-📊 Excel Analysis
+📸 Dataset Preview
 
-Screenshots highlighting data cleaning, data organization, and analysis performed using Microsoft Excel.
+A preview of the cybersecurity incident dataset used for the analysis.
+
+![Dataset Preview](images/dataset-preview.png)
 
 ---
 
@@ -111,6 +113,8 @@ percentage contributions, cumulative contribution, and overall growth.
 🗄️ SQL Analysis
 
 Screenshots showcasing SQL queries and analytical results using MySQL.
+
+![SQL Analysis](images/dataset-preview.png)
 
 ---
 
@@ -174,6 +178,8 @@ The dashboard allows users to explore cybersecurity incident patterns interactiv
 📈 Final Power BI Dashboard
 
 An interactive dashboard presenting cybersecurity incident trends, yearly comparisons, incident categories, and key analytical findings.
+
+![Final Power BI Dashboard](images/dataset-preview.png)
 
 ---
 
