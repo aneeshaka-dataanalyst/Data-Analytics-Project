@@ -27,6 +27,12 @@ This project focuses on exploring grocery sales data, identifying patterns, anal
 
 To demonstrate practical data analytics skills by transforming grocery sales data into meaningful information and presenting the analysis through Excel and Power BI.
 
+## 📸 Dataset Preview
+
+The dataset contains **1,000 records**, providing the foundation for the analysis.
+
+![Dataset Preview](images/dataset-preview.png)
+
 ## 💡 Skills Demonstrated
 
 Excel | Power BI | Data Cleaning | Data Analysis | Data Visualization | Dashboard Development | Analytical Thinking
